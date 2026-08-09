@@ -1,0 +1,14 @@
+{
+ "label": {
+  "term": "Vitamin B complex",
+  "matched_query": "openfda.generic_name:\"Vitamin B complex\"",
+  "generic_name": "CA98, CAROTENOID, DNA, GLUTATHIONE, OMEGA 3, PITUITARUM, RNA, VITAMIN B COMPLEX, VITAMIN C, VITAMIN D3, VITAMIN E",
+  "brand_name": "Telomere - DNA",
+  "route": "ORAL",
+  "sections": {
+   "indications_and_usage": "Uses: Temporarily supports the body's ability to maintain or rebuild telomere length, aid cellular function and guard against DNA damage.*",
+   "dosage_and_administration": "Directions: Adults: Hold the spray-top close to your open mouth and spray twice directly under your tongue, three times a day. Some people notice improvement within three weeks, others take longer.",
+   "warnings": "Warnings: Not for use on children. If symptoms continue to recur, or if sleeplessness persists continuously for more than two weeks, consult a physician. I nsomnia may be a symptom of a serious underlying medical illness. As with all medicines, if you are pregnant or breast feeding, consult a health professional before using this product. Keep out of reach of children. In case of overdose, get medical help or contact a Poison Control Center right away. Keep out of reach of children."
+  }
+ }
+}

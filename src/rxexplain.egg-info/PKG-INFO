@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: rxexplain
+Version: 1.0.0
+Summary: Medical Prescription Explanation System - explains Indian-style prescriptions in plain English
+Requires-Python: >=3.11
+Requires-Dist: openai>=1.55
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: streamlit>=1.36
+Requires-Dist: pandas>=2.2
+Requires-Dist: rouge-score>=0.1.2
+Requires-Dist: sacrebleu>=2.4
+Requires-Dist: textstat>=0.7.3
+Requires-Dist: requests>=2.31
+Requires-Dist: matplotlib>=3.8

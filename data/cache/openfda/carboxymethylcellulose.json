@@ -1,0 +1,14 @@
+{
+ "label": {
+  "term": "Carboxymethylcellulose",
+  "matched_query": "openfda.generic_name:\"Carboxymethylcellulose\"",
+  "generic_name": "CARBOXYMETHYLCELLULOSE SODIUM",
+  "brand_name": "TheraTears Dry and Tired",
+  "route": "OPHTHALMIC",
+  "sections": {
+   "indications_and_usage": "Uses For the temporary relief of burning and irritation due to dryness of the eye. For the temporary relief of discomfort due to minor irritations of the eye or from exposure to wind and sun. For use as a lubricant to prevent further irritation or to relieve dryness of the eye.",
+   "dosage_and_administration": "Directions To open, twist tab completely off. Instill 1 or 2 drops into affected eye(s) as needed and discard container.",
+   "warnings": "Warnings For use in the eyes only. Do not use if solution changes color or becomes cloudy. When using this product ■ do not touch tip of container to any surface to avoid contamination. ■ do not reuse; once opened discard. Stop use and ask a doctor if ■ you experience eye pain, changes in vision, continued redness or irritation of the eye. ■ the condition worsens or persists for more than 72 hours. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  }
+ }
+}

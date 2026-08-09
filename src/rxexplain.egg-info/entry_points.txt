@@ -1,0 +1,2 @@
+[console_scripts]
+rxexplain = rxexplain.cli:main

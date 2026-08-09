@@ -1,0 +1,14 @@
+{
+ "label": {
+  "term": "Calcium carbonate",
+  "matched_query": "openfda.generic_name:\"Calcium carbonate\"",
+  "generic_name": "CALCIUM CARBONATE",
+  "brand_name": "ANTACID",
+  "route": "ORAL",
+  "sections": {
+   "indications_and_usage": "Uses relieves acid indigestion heartburn sour stomach upset stomach associated with these symptoms",
+   "dosage_and_administration": "Directions take one to four tablets daily. do not take more than 4 tablets in 24 hours do not use the maximum dosage for more than 2 weeks",
+   "warnings": "Warnings Ask a doctor or pharmacist before use if you are taking a prescription drug. Antacids may interact with certain prescription drugs. Stop use and ask a doctor if symptoms last more than 2 weeks. If pregnant or breast-feeding, ask a health professional before use."
+  }
+ }
+}

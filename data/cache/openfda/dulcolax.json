@@ -1,0 +1,14 @@
+{
+ "label": {
+  "term": "Dulcolax",
+  "matched_query": "openfda.brand_name:\"Dulcolax\"",
+  "generic_name": "BISACODYL",
+  "brand_name": "Dulcolax Laxative",
+  "route": "RECTAL",
+  "sections": {
+   "indications_and_usage": "Use for relief of occasional constipation and irregularity this product generally produces bowel movement in 15 minutes to 1 hour",
+   "dosage_and_administration": "Directions Peel open plastic. Insert suppository into rectum, pointed end first. Retain about 15 to 20 minutes. adults and children 12 years of age and over 1 suppository in a single daily dose. children 6 to under 12 years of age ½ suppository in a single daily dose children under 6 years of age ask a doctor",
+   "warnings": "Warnings For rectal use only Ask a doctor before use if you have stomach pain, nausea or vomiting noticed a sudden change in bowel habits that lasts more than 2 weeks When using this product it may cause stomach discomfort, faintness, rectal burning and mild cramps Stop use and ask a doctor if you have rectal bleeding or fail to have a bowel movement after using this product. These could be signs of a serious condition. you need to use a laxative for more than 1 week If pregnant or breast-feeding, ask a health professional before use. Keep out of reach of children. If swallowed, get medical help or contact a Poison Control Center right away."
+  }
+ }
+}

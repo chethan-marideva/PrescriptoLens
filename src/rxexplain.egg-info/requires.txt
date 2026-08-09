@@ -1,0 +1,9 @@
+openai>=1.55
+python-dotenv>=1.0
+streamlit>=1.36
+pandas>=2.2
+rouge-score>=0.1.2
+sacrebleu>=2.4
+textstat>=0.7.3
+requests>=2.31
+matplotlib>=3.8
